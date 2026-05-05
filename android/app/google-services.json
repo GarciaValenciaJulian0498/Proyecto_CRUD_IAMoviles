@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019925463364",
+    "project_id": "crud-agencia-garcia-iamoviles",
+    "storage_bucket": "crud-agencia-garcia-iamoviles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019925463364:android:9cd406f6550b60c25d5711",
+        "android_client_info": {
+          "package_name": "com.example.crud_agencia_iamoviles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuyfk2mIHOBBwJX5bzR35cbEYF2gGr6DI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
